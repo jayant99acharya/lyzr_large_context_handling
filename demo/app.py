@@ -435,15 +435,30 @@ def handle_get_stats():
         emit('error', {'message': str(e)})
 
 
+# Add health check endpoint for hosting platforms
+@app.route('/health')
+def health_check():
+    """Health check endpoint for load balancers."""
+    return jsonify({
+        'status': 'healthy',
+        'timestamp': datetime.now().isoformat(),
+        'version': '1.0.0'
+    })
+
+
 if __name__ == '__main__':
     # Create data directory
     os.makedirs('./data', exist_ok=True)
+    
+    # Get port from environment variable (for Heroku/Railway/etc)
+    port = int(os.environ.get('PORT', 5000))
+    debug = os.environ.get('FLASK_DEBUG', 'false').lower() == 'true'
     
     # Run the app
     socketio.run(
         app,
         host='0.0.0.0',
-        port=5000,
-        debug=True,
+        port=port,
+        debug=debug,
         allow_unsafe_werkzeug=True
     )
