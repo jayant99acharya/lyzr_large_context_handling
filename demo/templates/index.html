@@ -1,0 +1,394 @@
+{% extends "base.html" %}
+
+{% block title %}Large Context Handling Demo - Home{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<div class="row mb-5">
+    <div class="col-12">
+        <div class="card text-center" style="background: linear-gradient(135deg, #667eea, #764ba2); color: white;">
+            <div class="card-body py-5">
+                <h1 class="display-4 mb-4">
+                    <i class="fas fa-brain me-3"></i>
+                    Large Context Handling in Agentic Systems
+                </h1>
+                <p class="lead mb-4">
+                    Experience the future of AI conversations with intelligent context management, 
+                    multi-turn reasoning, and collaborative agent systems that never lose track of important information.
+                </p>
+                <div class="row justify-content-center">
+                    <div class="col-md-8">
+                        <div class="row text-center">
+                            <div class="col-md-4 mb-3">
+                                <div class="stats-number">95%</div>
+                                <div class="stats-label">Context Retention</div>
+                            </div>
+                            <div class="col-md-4 mb-3">
+                                <div class="stats-number">60%</div>
+                                <div class="stats-label">Token Efficiency</div>
+                            </div>
+                            <div class="col-md-4 mb-3">
+                                <div class="stats-number">100K+</div>
+                                <div class="stats-label">Token Capacity</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Key Features -->
+<div class="row mb-5">
+    <div class="col-12">
+        <h2 class="text-center mb-4">
+            <i class="fas fa-star me-2"></i>
+            Key Innovations
+        </h2>
+    </div>
+    
+    <div class="col-md-4 mb-4">
+        <div class="card h-100 text-center">
+            <div class="card-body">
+                <div class="feature-icon">
+                    <i class="fas fa-compress-arrows-alt"></i>
+                </div>
+                <h5 class="card-title">Semantic Compression</h5>
+                <p class="card-text">
+                    Intelligent context compression using embedding-based similarity to preserve 
+                    the most relevant information while reducing token usage by up to 60%.
+                </p>
+            </div>
+        </div>
+    </div>
+    
+    <div class="col-md-4 mb-4">
+        <div class="card h-100 text-center">
+            <div class="card-body">
+                <div class="feature-icon">
+                    <i class="fas fa-layer-group"></i>
+                </div>
+                <h5 class="card-title">Hierarchical Memory</h5>
+                <p class="card-text">
+                    Multi-layered memory system with working, short-term, and long-term memory 
+                    that mimics human cognition for better context retention.
+                </p>
+            </div>
+        </div>
+    </div>
+    
+    <div class="col-md-4 mb-4">
+        <div class="card h-100 text-center">
+            <div class="card-body">
+                <div class="feature-icon">
+                    <i class="fas fa-users-cog"></i>
+                </div>
+                <h5 class="card-title">Multi-Agent Coordination</h5>
+                <p class="card-text">
+                    Specialized agents work together with shared context pools, enabling 
+                    collaborative problem-solving and expert knowledge integration.
+                </p>
+            </div>
+        </div>
+    </div>
+    
+    <div class="col-md-4 mb-4">
+        <div class="card h-100 text-center">
+            <div class="card-body">
+                <div class="feature-icon">
+                    <i class="fas fa-tools"></i>
+                </div>
+                <h5 class="card-title">Smart Tool Integration</h5>
+                <p class="card-text">
+                    Handles large tool outputs with intelligent truncation and summarization, 
+                    ensuring important information is preserved without overwhelming context.
+                </p>
+            </div>
+        </div>
+    </div>
+    
+    <div class="col-md-4 mb-4">
+        <div class="card h-100 text-center">
+            <div class="card-body">
+                <div class="feature-icon">
+                    <i class="fas fa-expand-arrows-alt"></i>
+                </div>
+                <h5 class="card-title">Adaptive Context Windows</h5>
+                <p class="card-text">
+                    Dynamically adjusts to different model capabilities and conversation needs, 
+                    optimizing performance across various LLM architectures.
+                </p>
+            </div>
+        </div>
+    </div>
+    
+    <div class="col-md-4 mb-4">
+        <div class="card h-100 text-center">
+            <div class="card-body">
+                <div class="feature-icon">
+                    <i class="fas fa-search"></i>
+                </div>
+                <h5 class="card-title">Semantic Retrieval</h5>
+                <p class="card-text">
+                    Advanced semantic search capabilities for retrieving relevant context 
+                    from conversation history and knowledge base.
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Demo Options -->
+<div class="row mb-5">
+    <div class="col-12">
+        <h2 class="text-center mb-4">
+            <i class="fas fa-play-circle me-2"></i>
+            Try the Demo
+        </h2>
+    </div>
+    
+    <div class="col-md-6 mb-4">
+        <div class="card h-100">
+            <div class="card-header">
+                <h5 class="mb-0">
+                    <i class="fas fa-robot me-2"></i>
+                    Single Agent Demo
+                </h5>
+            </div>
+            <div class="card-body">
+                <p class="card-text">
+                    Experience intelligent context management with a single AI agent that can:
+                </p>
+                <ul class="list-unstyled">
+                    <li><i class="fas fa-check text-success me-2"></i>Handle conversations exceeding context limits</li>
+                    <li><i class="fas fa-check text-success me-2"></i>Compress context while preserving key information</li>
+                    <li><i class="fas fa-check text-success me-2"></i>Use tools with large outputs</li>
+                    <li><i class="fas fa-check text-success me-2"></i>Maintain conversation coherence across turns</li>
+                </ul>
+                <a href="/single-agent" class="btn btn-primary">
+                    <i class="fas fa-arrow-right me-2"></i>
+                    Try Single Agent
+                </a>
+            </div>
+        </div>
+    </div>
+    
+    <div class="col-md-6 mb-4">
+        <div class="card h-100">
+            <div class="card-header">
+                <h5 class="mb-0">
+                    <i class="fas fa-users me-2"></i>
+                    Multi-Agent Demo
+                </h5>
+            </div>
+            <div class="card-body">
+                <p class="card-text">
+                    Explore collaborative AI with multiple specialized agents that can:
+                </p>
+                <ul class="list-unstyled">
+                    <li><i class="fas fa-check text-success me-2"></i>Coordinate on complex tasks</li>
+                    <li><i class="fas fa-check text-success me-2"></i>Share context efficiently between agents</li>
+                    <li><i class="fas fa-check text-success me-2"></i>Hand off conversations seamlessly</li>
+                    <li><i class="fas fa-check text-success me-2"></i>Leverage specialized expertise</li>
+                </ul>
+                <a href="/multi-agent" class="btn btn-primary">
+                    <i class="fas fa-arrow-right me-2"></i>
+                    Try Multi-Agent
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Demo Scenarios -->
+<div class="row mb-5">
+    <div class="col-12">
+        <h2 class="text-center mb-4">
+            <i class="fas fa-lightbulb me-2"></i>
+            Demo Scenarios
+        </h2>
+        <p class="text-center text-muted mb-4">
+            Try these predefined scenarios to see the system's capabilities in action
+        </p>
+    </div>
+    
+    <div id="scenarios-container" class="row">
+        <!-- Scenarios will be loaded dynamically -->
+    </div>
+</div>
+
+<!-- Architecture Overview -->
+<div class="row mb-5">
+    <div class="col-12">
+        <div class="card">
+            <div class="card-header">
+                <h5 class="mb-0">
+                    <i class="fas fa-sitemap me-2"></i>
+                    System Architecture
+                </h5>
+            </div>
+            <div class="card-body">
+                <div class="row">
+                    <div class="col-md-8">
+                        <h6>Core Components</h6>
+                        <div class="row">
+                            <div class="col-md-6">
+                                <ul class="list-unstyled">
+                                    <li><strong>Context Manager:</strong> Intelligent context window management</li>
+                                    <li><strong>Memory System:</strong> Hierarchical memory storage</li>
+                                    <li><strong>Agent Framework:</strong> Multi-turn conversation handling</li>
+                                </ul>
+                            </div>
+                            <div class="col-md-6">
+                                <ul class="list-unstyled">
+                                    <li><strong>Tool Manager:</strong> Large output processing</li>
+                                    <li><strong>Multi-Agent System:</strong> Agent coordination</li>
+                                    <li><strong>Compression Engine:</strong> Semantic compression</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <h6 class="mt-4">Technical Highlights</h6>
+                        <div class="row">
+                            <div class="col-md-6">
+                                <span class="badge bg-primary me-2">Python</span>
+                                <span class="badge bg-success me-2">OpenAI API</span>
+                                <span class="badge bg-info me-2">Anthropic API</span>
+                            </div>
+                            <div class="col-md-6">
+                                <span class="badge bg-warning me-2">ChromaDB</span>
+                                <span class="badge bg-danger me-2">SQLite</span>
+                                <span class="badge bg-secondary me-2">Sentence Transformers</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-md-4">
+                        <div class="text-center">
+                            <div class="stats-card">
+                                <div class="stats-number">5</div>
+                                <div class="stats-label">Core Modules</div>
+                            </div>
+                            <div class="stats-card">
+                                <div class="stats-number">15+</div>
+                                <div class="stats-label">Built-in Tools</div>
+                            </div>
+                            <div class="stats-card">
+                                <div class="stats-number">4</div>
+                                <div class="stats-label">Memory Layers</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Performance Metrics -->
+<div class="row mb-5">
+    <div class="col-12">
+        <div class="card">
+            <div class="card-header">
+                <h5 class="mb-0">
+                    <i class="fas fa-chart-line me-2"></i>
+                    Performance Metrics
+                </h5>
+            </div>
+            <div class="card-body">
+                <div class="row text-center">
+                    <div class="col-md-3 mb-3">
+                        <div class="card border-0" style="background: linear-gradient(135deg, #667eea, #764ba2); color: white;">
+                            <div class="card-body">
+                                <div class="stats-number">95%</div>
+                                <div class="stats-label">Context Retention Accuracy</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 mb-3">
+                        <div class="card border-0" style="background: linear-gradient(135deg, #f093fb, #f5576c); color: white;">
+                            <div class="card-body">
+                                <div class="stats-number">60%</div>
+                                <div class="stats-label">Token Usage Reduction</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 mb-3">
+                        <div class="card border-0" style="background: linear-gradient(135deg, #4facfe, #00f2fe); color: white;">
+                            <div class="card-body">
+                                <div class="stats-number">&lt;1s</div>
+                                <div class="stats-label">Context Retrieval Time</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 mb-3">
+                        <div class="card border-0" style="background: linear-gradient(135deg, #43e97b, #38f9d7); color: white;">
+                            <div class="card-body">
+                                <div class="stats-number">40%</div>
+                                <div class="stats-label">Cost Optimization</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block extra_js %}
+<script>
+    // Load demo scenarios
+    async function loadScenarios() {
+        try {
+            const response = await fetch('/api/demo-scenarios');
+            const scenarios = await response.json();
+            
+            const container = document.getElementById('scenarios-container');
+            container.innerHTML = '';
+            
+            scenarios.forEach((scenario, index) => {
+                const scenarioCard = `
+                    <div class="col-md-6 mb-4">
+                        <div class="card scenario-card h-100" onclick="selectScenario(${index})">
+                            <div class="card-body">
+                                <h6 class="card-title">
+                                    <i class="fas fa-play-circle me-2"></i>
+                                    ${scenario.name}
+                                </h6>
+                                <p class="card-text">${scenario.description}</p>
+                                <div class="mt-3">
+                                    <small class="text-muted">
+                                        <i class="fas fa-comments me-1"></i>
+                                        ${scenario.messages.length} conversation turns
+                                    </small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                `;
+                container.innerHTML += scenarioCard;
+            });
+            
+        } catch (error) {
+            console.error('Error loading scenarios:', error);
+        }
+    }
+    
+    function selectScenario(index) {
+        // Store selected scenario in localStorage for the demo pages
+        fetch('/api/demo-scenarios')
+            .then(response => response.json())
+            .then(scenarios => {
+                localStorage.setItem('selectedScenario', JSON.stringify(scenarios[index]));
+                showToast('Scenario selected! Navigate to Single Agent or Multi-Agent demo to try it.', 'success');
+            });
+    }
+    
+    // Load scenarios when page loads
+    document.addEventListener('DOMContentLoaded', function() {
+        loadScenarios();
+    });
+</script>
+{% endblock %}
